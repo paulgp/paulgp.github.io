@@ -1,0 +1,90 @@
+---
+layout: null
+permalink: /llms.txt
+---
+# Paul Goldsmith-Pinkham
+
+> Personal website of Paul Goldsmith-Pinkham, Associate Professor of Finance at the Yale School of Management. His research covers applied econometrics and causal inference, household and consumer finance, and financial markets. The site hosts his research papers, CV, teaching materials, and his blog, "A Causal Affair."
+
+Notes for reading this site:
+
+- The canonical domain is https://paulgp.com (older links to paulgp.github.io point to the same content).
+- The papers page (https://paulgp.com/papers.html) is the authoritative source for the current list of papers, their publication status, and abstracts. Statuses listed below (e.g. "Revise and Resubmit") change over time; check the papers page or CV before citing a status.
+- Most paper links are PDFs. Papers hosted on arXiv have HTML and TeX source available there.
+- Contact: paul.goldsmith-pinkham@yale.edu; Bluesky [@paulgp.com](https://bsky.app/profile/paulgp.com). He is no longer on Twitter.
+
+## Main pages
+
+- [Home](https://paulgp.com/): Short bio, contact details, and links to everything else
+- [Research papers](https://paulgp.com/papers.html): Full list of working papers and publications with abstracts
+- [CV](https://paulgp.com/papers/cv.pdf): Curriculum vitae (PDF)
+- [Research and teaching statement](https://paulgp.com/papers/research_statement.pdf): Overview of research agenda and teaching (PDF)
+- [Blog: A Causal Affair](https://paulgp.com/blog.html): Posts on causal inference, econometrics, household finance, the economics job market, and using AI in research
+- [Blog feed](https://paulgp.com/feed.xml): Atom feed of blog posts
+- [Substack: A Causal Affair](https://paulgp.substack.com): The Substack version of his blog, which carries posts not hosted on this site, including a series on using Claude Code for research
+
+## Teaching
+
+- [Ph.D. applied empirical methods course](https://github.com/paulgp/applied-methods-phd): Lecture slides and materials for his Ph.D. course on applied empirical methods
+- [Gary Chamberlain lecture notes](https://paulgp.com/2021/05/27/gary-chamberlain-lectures.html): Notes from Gary Chamberlain's Harvard Econ 2120 econometrics course
+- [Beamer tips](https://paulgp.com/2018/04/30/beamer-tips.html): Advice on making academic slides
+
+## Working papers
+
+- [Non-robustness of diffusion estimates on networks with measurement error](https://arxiv.org/abs/2403.05704): with Arun Chandrasekhar, Tyler McCormick, Samuel Thau, and Jerry Wei. Second-round R&R, Econometrica
+- [Human-AI Collaboration in Radiology: The Case of Pulmonary Embolism](https://paulgp.com/papers/Radiology.pdf): with Chenhao Tan and Alexander Zentefis
+- [Causal Inference in Financial Event Studies](https://paulgp.com/papers/financial_event_studies_august2026.pdf): with Tianshu Lyu
+- [Anonymity and Identity Online](https://arxiv.org/abs/2409.15948): with Florian Ederer and Kyle Jensen. Revise and resubmit, Review of Economic Studies
+- [Contagion Effects of the Silicon Valley Bank Run](https://arxiv.org/abs/2308.06642): with Dong Beom Choi and Tanju Yorulmazer. Reject and resubmit, Journal of Financial Economics
+- [Tracking the Credibility Revolution across Fields](https://arxiv.org/abs/2405.20604): Sole-authored. Submitted, Journal of Econometrics. [Latest draft PDF](https://paulgp.com/papers/tracking_credibility_august2026.pdf)
+- [Macroeconomic Effects of Debt Relief: Consumer Bankruptcy Protections in the Great Recession](https://paulgp.com/papers/Macroeconomic_Effects_of_Debt_Relief_Posting_342019.pdf): with Adrien Auclert and Will Dobbie. Revise and resubmit, American Economic Review
+- [Gender Representation in Economics Across Topics and Time: Evidence from the NBER Summer Institute](https://paulgp.com/papers/cgp_nbergender.pdf): with Anusha Chari. Reject and resubmit, Review of Economics and Statistics
+
+## Publications
+
+- [The Great Equalizer: Medicare and the Geography of Consumer Financial Strain](https://paulgp.com/papers/GPW_compressed.pdf): with Maxim Pinkovskiy and Jacob Wallace. Conditionally accepted, Review of Economics and Statistics
+- [Leniency Designs: An Operator's Manual](https://doi.org/10.1257/jep.20251480): with Peter Hull and Michal Kolesár. Journal of Economic Perspectives, August 2026. [Replication code](https://github.com/paulgp/GPHK_JEP_Replication_Package)
+- [Anonymous Attention and Abuse](https://florianederer.github.io/anonymous_P&P.pdf): with Florian Ederer and Kyle Jensen. AEA Papers and Proceedings, May 2025
+- [Contamination Bias in Linear Regressions](https://paulgp.com/papers/gphk_feb152024.pdf): with Peter Hull and Michal Kolesár. American Economic Review, December 2024
+- [Heterogeneous Real Estate Agents and the Housing Cycle](https://paulgp.com/papers/Heterogeneous_Real_Estate_Agents_and_the_Housing_Cycle.pdf): with Sonia Gilbukh. Review of Financial Studies, November 2024
+- [Sea Level Rise and Municipal Bond Yields](https://doi.org/10.1093/rfs/hhad041): with Matthew Gustafson, Ryan Lewis, and Michael Schwert. Review of Financial Studies, May 2023. Jacobs Levy Center Research Paper Prize for Outstanding Paper, 2021
+- [The Gender Gap in Housing Returns](https://paulgp.com/papers/Gender_Gap_in_Housing_Returns.pdf): with Kelly Shue. Journal of Finance, March 2023. WFA 2020 Wharton-WRDS award for Best Empirical Finance Paper
+- [Measuring Changes in Disparity Gaps: An Application to Health Insurance](https://paulgp.com/papers/aerpp_medicare.pdf): with Karen Jiang, Zirui Song, and Jacob Wallace. AEA Papers and Proceedings, May 2022
+- [Predictably Unequal? The Effects of Machine Learning on Credit Markets](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3072038): with Andreas Fuster, Tarun Ramadorai, and Ansgar Walther. Journal of Finance, February 2022. Brattle Group Prize in Corporate Finance (first place), 2022; WFA 2019 Wharton-WRDS award for Best Empirical Finance Paper
+- [Changes in Racial and Ethnic Disparities in Access to Care and Health Among US Adults at Age 65 Years](https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2782345): with Jacob Wallace, Karen Jiang, and Zirui Song. JAMA Internal Medicine, July 2021
+- [Interacting Regional Policies in Containing a Disease](https://www.pnas.org/content/118/19/e2021520118): with Arun G. Chandrasekhar, Matthew Jackson, and Samuel Thau. Proceedings of the National Academy of Sciences, April 2021
+- [Bartik Instruments: What, When, Why, and How](https://paulgp.com/papers/bartik_gpss.pdf): with Isaac Sorkin and Henry Swift. American Economic Review, August 2020. [Code](https://github.com/paulgp/bartik-weight)
+- [Bad Credit, No Problem? Credit and Labor Market Consequences of Bad Credit Reports](https://ssrn.com/abstract=2844316): with Will Dobbie, Neale Mahoney, and Jae Song. Journal of Finance, June 2020
+- [Opting Out of Good Governance](https://paulgp.com/papers/ADRCombined_Draft_20170518.pdf): with Fritz Foley, Jonathon Greenstein, and Eric Zwick. Journal of Empirical Finance, March 2018
+- [Consumer Bankruptcy and Financial Health](https://www.nber.org/papers/w21032): with Will Dobbie and Crystal Yang. Review of Economics and Statistics, December 2017
+- [Social Networks and the Identification of Peer Effects](https://doi.org/10.1080/07350015.2013.801251): with Guido Imbens. Journal of Business & Economic Statistics, July 2013
+- [Credit Ratings and Security Prices in the Subprime MBS Market](https://www.aeaweb.org/articles?id=10.1257/aer.101.3.115): with Adam Ashcraft, Peter Hull, and James Vickery. AEA Papers and Proceedings, May 2011
+- [Liquidity, Bank Runs, and Bailouts: Spillover Effects During the Northern Rock Episode](https://doi.org/10.1007/s10693-009-0079-2): with Tanju Yorulmazer. Journal of Financial Services Research, December 2009
+- [Composite Poisson Models for Goal Scoring](https://doi.org/10.2202/1559-0410.1107): with Phil Everson. Journal of Quantitative Analysis in Sports, 2008
+
+## Blog posts
+
+{% for post in site.posts -%}
+{%- unless post.exclude or post.tags contains 'Links' -%}
+- [{{ post.title | strip }}](https://paulgp.com{{ post.url }}): {{ post.date | date: "%B %-d, %Y" }}{% if post.tags.size > 0 %}. Topics: {{ post.tags | join: ", " }}{% endif %}
+{% endunless -%}
+{%- endfor %}
+## Substack posts
+
+These posts live on his Substack (https://paulgp.substack.com), not on this site. The list is a selection, not a complete index; see the Substack archive for the rest.
+
+- [Getting Started with Claude Code: A Researcher's Setup Guide](https://paulgp.substack.com/p/getting-started-with-claude-code): First post in the Claude Code series written for Markus Academy
+- [From an Empty Folder to a Figure using Claude Code](https://paulgp.substack.com/p/from-an-empty-folder-to-a-figure): Claude Code series
+- [From EDGAR Filings to a Structured Database using Claude Code](https://paulgp.substack.com/p/from-edgar-filings-to-a-structured): Claude Code series
+- [Large Datasets and Structured Databases: Claude Code for Economists](https://paulgp.substack.com/p/large-datasets-and-structured-databases): Claude Code series
+- [Writing & Thinking with AI Assistance](https://paulgp.substack.com/p/writing-and-thinking-with-ai-assistance): Claude Code series
+- [Setting up GitHub Copilot and VS Code](https://paulgp.substack.com/p/setting-up-github-copilot-and-vscode): Setup guide for AI-assisted coding in VS Code
+
+## Optional
+
+- [Covid-19 publications](https://paulgp.com/papers.html): Seven co-authored papers on Covid-19 public health messaging, vaccination campaigns, and mortality (Nature Medicine, Science, JAMA Internal Medicine, JAMA Network Open, Annals of Internal Medicine, Review of Economics and Statistics, AEA P&P), listed at the bottom of the papers page
+- [Parsing the Content of Bank Supervision](https://www.newyorkfed.org/research/staff_reports/sr770.html): Inactive working paper with Beverly Hirtle and David Lucca
+- [MBS Ratings and the Mortgage Credit Boom](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1615613): Inactive working paper with Adam Ashcraft and James Vickery
+- [Presentation gallery](https://paulgp.com/presentation_gallery.html): Slide decks from talks (PDFs under https://paulgp.com/presentations/)
+- [Terminal recordings](https://paulgp.com/recordings.html): Asciinema terminal session recordings
+- Links of the Day: Short daily link roundups from late 2025, listed on the [blog index](https://paulgp.com/blog.html)
