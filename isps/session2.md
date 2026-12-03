@@ -4,8 +4,6 @@ title: "ISPS Session 2: a verifiable workflow"
 permalink: /isps/session2/
 ---
 
-# A verifiable workflow
-
 *Using AI in Your Social Science Research, Session 2 (ISPS, 3 December 2026)*
 
 This page collects the prompts from the session, organized around making a project remember things for you. There are three pieces. **Judgment** means stating your preferences before the work starts, in a `CLAUDE.md` file. **Precision** means giving the agent the context that prevents miscommunication, with the codebook stored alongside the data. **Verification** means keeping a history you can check, through git and GitHub issues, commits, and pull requests.
