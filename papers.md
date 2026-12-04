@@ -36,7 +36,7 @@ with Anusha Chari (Reject and Resubmit, **Review of Economics and Statistics**) 
 ### Publications
 
 1. [The Great Equalizer: Medicare and the Geography of Consumer Financial Strain](http://paulgp.github.io/papers/GPW_compressed.pdf) <br>
-with Maxim Pinkovskiy and Jacob Wallace (Conditionally Accepted, **Review of Economics and Statistics**) <button class="accordion"> Abstract </button>
+with Maxim Pinkovskiy and Jacob Wallace (Forthcoming, **Review of Economics and Statistics**) <button class="accordion"> Abstract </button>
     <div class="panel" style="background-color: #F1F1F1; color: #666; padding: 10px;"> We use a five percent sample of Americans' credit bureau data, combined with a regression discontinuity approach, to estimate the effect of universal health insurance at age 65—when most Americans become eligible for Medicare—at the national, state, and local level. We find a 30 percent reduction in debt collections—and a two-thirds reduction in the geographic varia- tion in collections—with limited effects on other financial outcomes. The areas that experienced larger reductions in collections debt at age 65 were concentrated in the Southern United States, and had higher shares of black residents, people with disabilities, and for-profit hospitals. </div>
 1. [Leniency Designs: An Operator's Manual](https://doi.org/10.1257/jep.20251480)  <br>
 with Peter Hull and Michal Kolesár  (August 2026, **Journal of Economic Perspectives**) [Code](https://github.com/paulgp/GPHK_JEP_Replication_Package) <button class="accordion"> Abstract </button> 

@@ -105,6 +105,8 @@ URL: #link("https://paulgp.github.io/")[`https://paulgp.github.io/`]
 
 = Published Research
 
+
++ Paul Goldsmith-Pinkham, Maxim Pinkovskiy, and Jacob Wallace (2026), #link("https://paulgp.github.io/papers/GPW_compressed.pdf")[“The Great Equalizer: Medicare and the Geography of Consumer Financial Strain”] (Forthcoming, #underline[Review of Economics and Statistics])
 + Paul Goldsmith-Pinkham, Peter Hull, and Michal Kolesár (2026), #link("https://doi.org/10.1257/jep.20251480")[“Leniency Designs: An Operator's Manual”], #underline[Journal of Economic Perspectives], 40(3): 213-240.
 + Florian Ederer, Paul Goldsmith-Pinkham, and Kyle Jensen (2025), #link("https://doi.org/10.1257/pandp.20251048")[“Anonymous Attention and Abuse”], #underline[AEA Papers and Proceedings], 115: 188-194.
 + Paul Goldsmith-Pinkham, Peter Hull, and Michal Kolesár (2024), #link("https://doi.org/10.1257/aer.20221116")[“Contamination Bias in Linear Regressions”], #underline[American Economic Review], 114(12): 4015-4051.
@@ -131,9 +133,7 @@ URL: #link("https://paulgp.github.io/")[`https://paulgp.github.io/`]
 + Paul Goldsmith-Pinkham and Tanju Yorulmazer (2010), #link("https://doi.org/10.1007/s10693-009-0079-2")[“Liquidity, Bank Runs, and Bailouts: Spillover Effects During the Northern Rock Episode”], #underline[Journal of Financial Services Research], 37(2-3): 83-98.
 + Phil Everson and Paul S. Goldsmith-Pinkham (2008), #link("https://doi.org/10.2202/1559-0410.1107")[“Composite Poisson Models for Goal Scoring”], #underline[Journal of Quantitative Analysis in Sports], 4(2).
 
-= Conditionally Accepted
 
-+ Paul Goldsmith-Pinkham, Maxim Pinkovskiy, and Jacob Wallace (2026), #link("https://paulgp.github.io/papers/GPW_compressed.pdf")[“The Great Equalizer: Medicare and the Geography of Consumer Financial Strain”] (Conditionally Accepted, #underline[Review of Economics and Statistics], March 14, 2026)
 
 = Revise and Resubmit
 
