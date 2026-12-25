@@ -138,7 +138,7 @@ URL: #link("https://paulgp.github.io/")[`https://paulgp.github.io/`]
 = Revise and Resubmit
 
 + Arun Chandrasekhar, Paul Goldsmith-Pinkham, Tyler McCormick, Samuel Thau and Jerry Wei (2026) #link("https://paulgp.github.io/papers/diffusion_error_CGPMTW.pdf")[“Non-robustness of diffusion estimates on networks with measurement error”] (2nd Round R\&R, #underline[Econometrica])
-+ Florian Ederer, Paul Goldsmith-Pinkham, and Kyle Jensen (2024) #link("https://florianederer.github.io/ejmr.pdf")[“Anonymity and Identity Online”] (Revise and Resubmit, #underline[Review of Economic Studies])
++ Florian Ederer, Paul Goldsmith-Pinkham, and Kyle Jensen (2026) #link("https://paulgp.github.io/papers/ejmr_december2026.pdf")[“Anonymity and Identity Online”] (Revise and Resubmit, #underline[Review of Economic Studies])
 + Dong Beom Choi, Paul Goldsmith-Pinkham, and Tanju Yorulmazer (2023) #link("https://arxiv.org/pdf/2308.06642.pdf")[“Contagion Effects of the Silicon Valley Bank Run”] (Reject and Resubmit, #underline[Journal of Financial Economics])
 + Adrien Auclert, Will Dobbie, and Paul Goldsmith-Pinkham (March 2019), #link("https://paulgp.github.io/papers/Macroeconomic_Effects_of_Debt_Relief_Posting_342019.pdf")[“Macroeconomic Effects of Debt Relief: Consumer Bankruptcy in the Great Recession”] [#link("https://paulgp.github.io/presentations/consumer_debt_relief_slides.pdf")[slides]] (Revise and Resubmit, #underline[American Economic Review])
 
