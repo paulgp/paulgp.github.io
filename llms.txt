@@ -31,10 +31,10 @@ Notes for reading this site:
 
 ## Working papers
 
+- [Anonymity and Identity Online](https://arxiv.org/abs/2409.15948): with Florian Ederer and Kyle Jensen. Revise and resubmit, Review of Economic Studies. [Latest draft PDF](https://paulgp.com/papers/ejmr_december2026.pdf). [LLM prompts](https://paulgp.com/papers/ejmr_llm_prompts.pdf)
 - [Non-robustness of diffusion estimates on networks with measurement error](https://arxiv.org/abs/2403.05704): with Arun Chandrasekhar, Tyler McCormick, Samuel Thau, and Jerry Wei. Second-round R&R, Econometrica
 - [Human-AI Collaboration in Radiology: The Case of Pulmonary Embolism](https://paulgp.com/papers/Radiology.pdf): with Chenhao Tan and Alexander Zentefis
 - [Causal Inference in Financial Event Studies](https://paulgp.com/papers/financial_event_studies_august2026.pdf): with Tianshu Lyu
-- [Anonymity and Identity Online](https://arxiv.org/abs/2409.15948): with Florian Ederer and Kyle Jensen. Revise and resubmit, Review of Economic Studies. [Latest draft PDF](https://paulgp.com/papers/ejmr_december2026.pdf). [LLM prompts](https://paulgp.com/papers/ejmr_llm_prompts.pdf)
 - [Contagion Effects of the Silicon Valley Bank Run](https://arxiv.org/abs/2308.06642): with Dong Beom Choi and Tanju Yorulmazer. Reject and resubmit, Journal of Financial Economics
 - [Tracking the Credibility Revolution across Fields](https://arxiv.org/abs/2405.20604): Sole-authored. Submitted, Journal of Econometrics. [Latest draft PDF](https://paulgp.com/papers/tracking_credibility_august2026.pdf)
 - [Macroeconomic Effects of Debt Relief: Consumer Bankruptcy Protections in the Great Recession](https://paulgp.com/papers/Macroeconomic_Effects_of_Debt_Relief_Posting_342019.pdf): with Adrien Auclert and Will Dobbie. Revise and resubmit, American Economic Review
