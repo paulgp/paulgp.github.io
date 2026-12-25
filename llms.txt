@@ -42,7 +42,7 @@ Notes for reading this site:
 
 ## Publications
 
-- [The Great Equalizer: Medicare and the Geography of Consumer Financial Strain](https://paulgp.com/papers/GPW_compressed.pdf): with Maxim Pinkovskiy and Jacob Wallace. Conditionally accepted, Review of Economics and Statistics
+- [The Great Equalizer: Medicare and the Geography of Consumer Financial Strain](https://paulgp.com/papers/GPW_compressed.pdf): with Maxim Pinkovskiy and Jacob Wallace. Forthcoming, Review of Economics and Statistics
 - [Leniency Designs: An Operator's Manual](https://doi.org/10.1257/jep.20251480): with Peter Hull and Michal Kolesár. Journal of Economic Perspectives, August 2026. [Replication code](https://github.com/paulgp/GPHK_JEP_Replication_Package)
 - [Anonymous Attention and Abuse](https://florianederer.github.io/anonymous_P&P.pdf): with Florian Ederer and Kyle Jensen. AEA Papers and Proceedings, May 2025
 - [Contamination Bias in Linear Regressions](https://paulgp.com/papers/gphk_feb152024.pdf): with Peter Hull and Michal Kolesár. American Economic Review, December 2024
